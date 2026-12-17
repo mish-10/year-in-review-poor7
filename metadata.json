@@ -1,0 +1,6 @@
+{
+  "name": "Year-in-Review Analyst – Advanced Edition",
+  "description": "Analyse uploaded journals, calendars, expenses, activity records, project logs and retrospectives with calculated metrics, Gemini-powered Q&A, and an executive PDF report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
